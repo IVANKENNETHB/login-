@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"poppins","sans-serif";
+}
+body{
+    background-color:rgb(72, 168, 195);
+    background:linear-gradient(to right,#e2e2ee,#c9d6c9);
+}
+.container{
+background:#fff;
+margin:50px auto;
+padding:1.5rem;
+width:500px;
+border-radius: 10px;
+box-shadow:0 20px 35px rgba(0, 0, 1,0.9);
+}
+form{
+margin: 0 2rem;
+}
+.form-title{
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 1.3rem;
+    margin-bottom: 0.4rem;
+}
+input{
+    color:inherit;
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #888080d3;
+    padding-left:1.5rem;
+    font-size: 15px;
+}
+.input-group{
+    padding:1% 0;
+    position: relative;
+}
+.input-group i{
+position: absolute;
+color:black;
+}
+input:focus{
+    background-color: transparent;
+    outline: transparent;
+    border-bottom: 2px solid hsl(231, 82%, 40%);
+}
+
+.recover{
+    text-align: right;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+.recover a{
+   
+    text-decoration: none;
+    color:rgb(94, 90, 206);
+}
+.recover a:hover{
+color: #1bdfe2;
+text-decoration: underline;
+}
+.btn{
+    font-size: 1.1rem;
+    padding: 8px 0;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    width: 100%;
+    background-color: #2db9dc;
+    color: white;
+    transition:0.7s;
+    cursor: pointer;
+}
+.btn:hover{
+background-color: rgb(20, 12, 88);
+}
+.or{
+    font-size: 1.1rem;
+    margin-top:0.5rem;
+    text-align: center;
+}
+.icons{
+    text-align: center;
+}
+.icons i{
+    color: #13a7d4;
+    padding:0.8rem 1.5rem;
+    border-radius:10px;
+    font-size:1.5rem;
+    cursor: pointer;
+    border: 2px solid #a997a8;
+    margin: 0 15px;
+    transition: 1s;
+}
+.icons i:hover{
+    background-color: #2bceea;
+    color: white;
+    font-size: 1.6rem;
+    border: none;
+}
+.links{
+    display: flex;
+    justify-content: space-around;
+    padding: 0 4rem;
+    margin-top:0.9rem;
+    font-weight: bold;
+}
+button{
+    color: #25d9e6;
+    border: none;
+    background-color: transparent;
+    font-size: 1rem;
+    font-weight: bold;
+}
+button:hover{
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
